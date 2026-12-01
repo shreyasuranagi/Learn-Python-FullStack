@@ -212,6 +212,39 @@
 
 
 
+//! BETTER APPRAOCH-thumb
+// function scanThumb(thumbMatches) {
+//   return new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//       if (thumbMatches) {
+//         resolve('Employee logged in Successfully');
+//       } else {
+//         reject('Employee NOT logged in!!');
+//       }
+//     }, 1500); // simulates unpredictable scan duration
+//   });
+// }
+
+// async function handleLogin(thumbMatches) {
+//   try {
+//     const logStatus = await scanThumb(thumbMatches);
+//     console.log(logStatus); // runs only when resolved
+//   } catch (err) {
+//     console.log(err); // runs when rejected
+//   }
+// }
+
+// handleLogin(true);
+// handleLogin(false);
+
+// Revised Short Explanation
+// Calling scanThumb(...) starts an async operation whose completion time isn't known upfront, so it returns a Promise.
+
+// Inside the Promise, resolve(...) marks it fulfilled on match, and reject(...) marks it rejected on mismatch.
+
+// handleLogin uses async / await to pause until scanThumb settles: if fulfilled, logStatus gets the value and logs; if rejected, await throws and catch (err) logs the failure reason.
+
+
 //!CAFE - tradidional approach then and catch
 
 function orderfood() {

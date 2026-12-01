@@ -4,25 +4,27 @@
 function orderfood(callback) {
     setTimeout(() => {
         console.log('your fav food is ordered!!');
+        callback()
     }, 2000)
-    callback()
+    
 }
 
 
 function preparefood(callback) {
     setTimeout(() => {
         console.log('done preparing food');
+        callback()
     }, 2000) // doesnt work in order if given 5000
-    callback()
+    
 }
 
 
 function payment(calback) {
     setTimeout(() => {
         console.log('payment is dont');
-
+        calback()
     }, 2000);
-    calback()
+    
 }
 
 
@@ -35,15 +37,18 @@ function takeaway(callback) {
 }
 
 
-orderfood(() => {
-    preparefood(() => {
-        payment(() => {
-            takeaway(() => {
-                console.log('Enjoy your food!');
-            });
-        });
-    });
-});
+// orderfood(() => {
+//     preparefood(() => {
+//         payment(() => {
+//             takeaway(() => {
+//                 console.log('Enjoy your food!');
+//             });
+//         });
+//     });
+// });
+
+
+
 
 
 //
@@ -60,3 +65,20 @@ orderfood(() => {
 // payment is dont
 // ready for takeaway!
 // Enjoy your food!
+
+
+
+
+//! wrong way of calling nested callbacks-
+// orderfood(preparefood(payment(
+//     takeaway(
+//     ()=>{console.log('enjoy')}
+// ))))
+// here JS calles the innermost to outermost functions as we are passing arguments no callbacks. eahc one executes from takeway
+// but each one returns udnefined and funally undefined is called by the orderfood whihc gives error-TypeError: calback is not a
+// function
+
+// ready for takeaway!
+// enjoy
+// payment is dont
+// TypeError: calback is not a function
