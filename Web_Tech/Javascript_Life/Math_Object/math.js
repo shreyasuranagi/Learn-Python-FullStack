@@ -84,8 +84,11 @@
 // 0.23262781811298994
 
 //! 0-10 random numbers - 10 included or not?
-// console.log(Math.random()*10); /2.5396457471516487
+// console.log(Math.random()*10); //2.5396457471516487
 // console.log(Math.trunc(Math.random()*10)); //0
+
+//! to generate random numbers between 0-10 10 inclusive
+// console.log(Math.floor(Math.random()*11)
 
 
 //! 1-10
@@ -93,9 +96,9 @@
 // console.log(Math.trunc(Math.random()*10+1)); //2 
 
 
-//! any given range- is 20 inclusive or not?
-// let min=10
-// let max=20
+//! any given range- both inclusive
+// let min=3
+// let max=6
 // console.log(Math.random()*(max-min+1));
 // console.log(Math.floor( Math.random()*(max-min+1))  + min);
 

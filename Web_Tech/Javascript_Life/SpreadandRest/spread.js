@@ -54,8 +54,24 @@
 
 
 
-let a=[1,4.5,'somu']
-console.log(...a) //1 4.5 somu
-for(let i=0; i,)
+// let a=[1,4.5,'somu']
+// console.log(...a) //1 4.5 somu
+// for(let i=0; i<a.length; i++){
+//     console.log(i)
+// }
 
-    try with nested values and non primitive vaues
+    // try with nested values and non primitive vaues
+
+let ar=[1,2,[12,13],4,5]
+let c=[...ar]
+console.log(ar)
+console.log(c)
+// [ 1, 2, [ 12, 13 ], 4, 5 ]
+// [ 1, 2, [ 12, 13 ], 4, 5 ]
+console.log()
+ar[2][1]=100
+ar[0]=300
+console.log(ar)
+console.log(c)
+// [ 300, 2, [ 12, 100 ], 4, 5 ]
+// [ 1, 2, [ 12, 100 ], 4, 5 ]
