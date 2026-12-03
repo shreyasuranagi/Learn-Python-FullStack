@@ -1,0 +1,145 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background-color: skyblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    height: 100%;
+    width: 80%;
+    background-color: blue;
+    justify-content: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+}
+
+.left {
+    background-color: blue;
+    color: white;
+    width: 35%;
+
+}
+
+.left div {
+    background-color: rgb(244, 242, 242);
+    color: black;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-left: 12px;
+    margin-right: 12px;
+    padding: 15px;
+}
+
+.right {
+    width: 65%;
+    background-color: rgb(246, 242, 242);
+    border-radius: 6px;
+    margin: 5px;
+}
+
+.amount {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+
+/*right*/
+.header {
+    height: 5%;
+    border-bottom: 2px solid;
+}
+
+.footer {
+    height: 5%;
+    border-top: 2px solid;
+}
+
+.main {
+    height: calc(100% - 5% - 5%);
+}
+
+.header li {
+    list-style: none;
+}
+
+.header ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: space-evenly;
+}
+
+/*main*/
+.main {
+    display: flex;
+    flex-direction: row;
+}
+
+.mainleft {
+    width: 30%;
+
+}
+
+.mainright {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    margin-right: 20px;
+
+}
+
+.right_offer {
+    background-color: rgb(178, 219, 235);
+    border-radius: 5px;
+    padding: 5px 5px;
+}
+
+.option {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(233, 230, 230);
+    height: 30%;
+    border-radius: 5px;
+}
+
+.qr_container {
+    background-color: grey;
+    color: white;
+    text-align: center;
+    width: 30%;
+}
+
+.qr_scan_options #circle {
+    border: 2px solid;
+    display: flex;
+    flex-direction: row;
+}
+
+.savings {
+    background-color: rgb(165, 228, 165);
+    width: 100%;
+}
+
+#circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: beige;
+
+}
