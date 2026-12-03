@@ -51,10 +51,50 @@
 
 
 
+// ----------------------------------------
 
 
 
+//! on onecompiler
 
+//!get
+// let date=new Date('2021-03-04')
+// console.log(date)
+
+// date.setHours(13)
+// console.log(date)
+
+// date.setMonth(7)
+// console.log(date)
+
+// date.setDate(25)
+// console.log(date)
+
+// date.setFullYear(2022)
+// console.log(date)
+/*
+2021-03-04T00:00:00.000Z
+2021-03-04T13:00:00.000Z
+2021-08-04T13:00:00.000Z
+2021-08-25T13:00:00.000Z
+2022-08-25T13:00:00.000Z
+*/
+
+//!set
+// let date=new Date()
+// console.log(date)
+
+// date.setHours(24)
+// console.log(date)
+
+// date.setMinutes(22)
+// console.log(date)
+
+/*
+2026-12-03T02:51:18.843Z
+2026-12-04T00:51:18.843Z
+2026-12-04T00:22:18.843Z
+*/
 
 
 
