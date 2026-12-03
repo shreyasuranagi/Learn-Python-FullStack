@@ -92,21 +92,21 @@
 
 //! convert json string to js object - JSON.parse()
 
-let data={
-    product:'milk',
-    price:54
-}
+// let data={
+//     product:'milk',
+//     price:54
+// }
 
-let json_data = JSON.stringify(data)
-console.log(json_data);
-console.log(typeof json_data);
-console.log(json_data.produce); //undefined //! note as it is string
+// let json_data = JSON.stringify(data)
+// console.log(json_data);
+// console.log(typeof json_data);
+// console.log(json_data.produce); //undefined //! note as it is string
 
 
-let obj_data=JSON.parse(json_data)
-console.log(obj_data);
-console.log(typeof obj_data);
-console.log(obj_data.product); //milk 
+// let obj_data=JSON.parse(json_data)
+// console.log(obj_data);
+// console.log(typeof obj_data);
+// console.log(obj_data.product); //milk 
 
 
 //output-
