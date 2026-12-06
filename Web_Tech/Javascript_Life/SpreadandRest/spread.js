@@ -219,5 +219,14 @@ d
 */
 
 
+//! unpack from a function
 
+// function print(a){
+//     var x=10
+//     console.log(a)
+//     console.log(x)
+// }
+// // print(5)
+// // console.log(print)
+// console.log()
 

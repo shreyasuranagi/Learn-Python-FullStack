@@ -1,5 +1,7 @@
 //! REST - combines the multiple values 
 
+
+
 //! Rest with function
 // function addition(...a){
 //     console.log(a) //[ 10, 20, 30 ]
