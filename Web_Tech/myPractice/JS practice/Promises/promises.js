@@ -12,3 +12,4 @@ order()
     .then(() => {
         return pay()
             .catch((err) => { console.log(err) })
+    })
