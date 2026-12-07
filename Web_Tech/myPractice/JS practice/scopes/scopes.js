@@ -117,3 +117,40 @@
 
 //10
 //100
+
+
+var math=99
+let phy=99
+const chem=99
+
+function update(){
+    var math=100 // we are declarign a new local variable
+    let phy=100
+    const chem=100
+    return math+phy+chem
+}
+let r =update()
+console.log(math) // why 99 and not 100
+console.log(phy)
+console.log(chem)
+
+if (r!=300){
+    console.log("inside if block");
+    
+    var fullmarks=false 
+    let total=r
+    console.log('no full marks');
+    console.log('total:',total);
+}
+else{
+    console.log("inside else block");
+    let fullmarks=true 
+    let total=r
+    console.log('no full marks');
+    console.log('total:',total);
+}
+console.log(fullmarks); 
+//undefined EVEN tho else block had let - because the fullmarks in IF block was defined with var and hoisted so accessd it as var is global
+// if both blocks and let - it woudl throw an error
+console.log(total); //Reference error total is not defined
+
