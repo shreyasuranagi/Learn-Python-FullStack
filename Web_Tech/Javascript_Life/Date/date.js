@@ -98,4 +98,39 @@
 
 
 
+//! try again in VSCODE - set Date methods
+//!settime
+let date=new Date('2021-03-04')
+console.log(date)
 
+date.setHours(13)
+console.log(date) //didnt work
+
+date.setMonth(7)
+console.log(date)
+
+date.setDate(25)
+console.log(date)
+
+date.setFullYear(2022)
+console.log(date)
+
+//!set
+let date1=new Date()
+console.log(date1)
+
+date1.setHours(24) // works diff on both 
+console.log(date1)
+
+date1.setMinutes(22) //works diff on both 
+console.log(date1)
+ 
+//*output-
+// 2021-03-04T00:00:00.000Z
+// 2021-03-04T08:00:00.000Z
+// 2021-08-04T08:00:00.000Z
+// 2021-08-25T08:00:00.000Z
+// 2022-08-25T08:00:00.000Z
+// 2026-12-08T05:18:28.581Z
+// 2026-12-08T19:18:28.581Z
+// 2026-12-08T18:52:28.581Z
