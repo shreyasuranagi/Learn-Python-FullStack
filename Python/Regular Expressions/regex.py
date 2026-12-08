@@ -20,7 +20,7 @@ import re
 # print(dates) # <re.Match object; span=(137, 147), match='12-09-2026'>
 
 #email
-# pattern=r'[A-Z]*[a-z]*\d*.[a-z]+.com'
-pattern = r'\w+.\w+.com'
-emails = re.findall(pattern,data)
-print(emails)
+# # pattern=r'[A-Z]*[a-z]*\d*.[a-z]+.com'
+# pattern = r'\w+.\w+.com'
+# emails = re.findall(pattern,data)
+# print(emails) # ['pallavi@gmail.com', 'Yashwanth123@gmail.com']
