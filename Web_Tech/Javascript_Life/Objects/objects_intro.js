@@ -27,95 +27,95 @@
 
 // console.log(userinfo);
 
-// // //~ Defintion
-// // /*
-// // objects are a programmmatical representation of a real world entity whose properties i.e., state and behaviours are represeneted as a key - value pairs
-// // */
+// //~ Defintion
+// /*
+// objects are a programmmatical representation of a real world entity whose properties i.e., state and behaviours are represeneted as a key - value pairs
+// */
 
 
-// // //~ DOT NOTATION
-// // //~ 1. accessing using dot notation
-// // console.log(userinfo.name)
-// // // console.log(subjects) // ReferenceError: subjects is not defined
-// // console.log(userinfo.subjects)
+// //~ DOT NOTATION
+// //~ 1. accessing using dot notation
+// console.log(userinfo.name)
+// // console.log(subjects) // ReferenceError: subjects is not defined
+// console.log(userinfo.subjects)
 
 
-// // //~ accessing functions that return(log required)
-// // console.log(userinfo.eating()) // [Function: eat]
+// //~ accessing functions that return(log required)
+// console.log(userinfo.eating()) // [Function: eat]
 
-// // //! dot notation not working on array
-// // let arr = [10, 20, 30]
-// // // console.log(arr."0")
-
-
-// // //~ 2. accessing function in objects (no log required)
-// // userinfo.resting('abc')
-// // userinfo.resting() //undefined is resting (considered as va?? ) //! var?
-
-// // //~ 3. accessing nested object items
-// // console.log(userinfo.address.code);
-// // console.log(userinfo.address[1]); // underfined COS what is inside address is an objects not an array
-
-// // //~ 3. accessing array tiems
-// // console.log(userinfo.subjects[2])
-
-// // //~ 4. accessng both neste dobject and array at the same time
-// // console.log(userinfo.address.wards[3]);
+// //! dot notation not working on array
+// let arr = [10, 20, 30]
+// // console.log(arr."0")
 
 
+// //~ 2. accessing function in objects (no log required)
+// userinfo.resting('abc')
+// userinfo.resting() //undefined is resting (considered as va?? ) //! var?
 
-// // ////////////////////
+// //~ 3. accessing nested object items
+// console.log(userinfo.address.code);
+// console.log(userinfo.address[1]); // underfined COS what is inside address is an objects not an array
 
-// // //~ Accessing object propertie  using square  brackets
+// //~ 3. accessing array tiems
+// console.log(userinfo.subjects[2])
 
-// // //~ 1. dynamic access of data
-// // let key='streak'
-// // console.log(userinfo.key) //undefined
-// // console.log(userinfo[key]) //7
-
-// // //~ 2. if the key has space in it
-// // // console.log(userinfo."is LoggedIn") //syntax errr
-// // console.log(userinfo["is LoggedIn"]) //true
-
-// // //~ 3. if the key has some special car init
-// // // console.log(userinfo(status%)) //syntax error
-// // console.log(userinfo["status%"]) //busy
-
-// // //~ 4. if the key is a number
-// // console.log(userinfo[0]) //some metadata first //! not referring to index here if the var is an object
-// // console.log(userinfo["0"]) //some metadata first
+// //~ 4. accessng both neste dobject and array at the same time
+// console.log(userinfo.address.wards[3]);
 
 
-// //  arr = [10, 20, 30]
-// // console.log(arr["0"])
-// // console.log(arr[0])
+
+// ////////////////////
+
+// //~ Accessing object propertie  using square  brackets
+
+// //~ 1. dynamic access of data
+// let key='streak'
+// console.log(userinfo.key) //undefined
+// console.log(userinfo[key]) //7
+
+// //~ 2. if the key has space in it
+// // console.log(userinfo."is LoggedIn") //syntax errr
+// console.log(userinfo["is LoggedIn"]) //true
+
+// //~ 3. if the key has some special car init
+// // console.log(userinfo(status%)) //syntax error
+// console.log(userinfo["status%"]) //busy
+
+// //~ 4. if the key is a number
+// console.log(userinfo[0]) //some metadata first //! not referring to index here if the var is an object
+// console.log(userinfo["0"]) //some metadata first
 
 
-// // //! MODIFYING OBJEVT PROPERTIES - CRUD
+//  arr = [10, 20, 30]
+// console.log(arr["0"])
+// console.log(arr[0])
 
-// // //~ ! CREATING
-// // let userData = {
-// //     name:'abc',
-// //     age:12,
-// //     flag:true,
-// //     10:"icse"
-// // }
 
-// // //~ READ
-// // console.log(userData)
-// // console.log(userData.age)
+// //! MODIFYING OBJEVT PROPERTIES - CRUD
 
-// // //~ ADDING
-// // userData.school='Sophia'
-// // console.log(userData)
+// //~ ! CREATING
+// let userData = {
+//     name:'abc',
+//     age:12,
+//     flag:true,
+//     10:"icse"
+// }
 
-// // //~ UPDATE
-// // userData.age=13
-// // console.log(userData)
+// //~ READ
+// console.log(userData)
+// console.log(userData.age)
 
-// // //~ DELETE
-// // delete userData.flag 
-// // console.log(userData);
+// //~ ADDING
+// userData.school='Sophia'
+// console.log(userData)
+
+// //~ UPDATE
+// userData.age=13
+// console.log(userData)
+
+// //~ DELETE
+// delete userData.flag 
+// console.log(userData);
 
 
 
