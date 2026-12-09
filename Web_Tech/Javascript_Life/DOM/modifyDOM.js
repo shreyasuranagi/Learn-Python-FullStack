@@ -3,6 +3,7 @@
 
 //~ innerHTML -get content
 // console.log(s.innerHTML)
+// console.log(typeof s.innerHTML)
 //* output - 
 /*
 <h1 class="heading">heading 1</h1>
@@ -104,10 +105,10 @@
 //! create a video tag, insert the data, append data
 
 // let v = document.createElement('video')
-// // v.innerHTML=
-// // `
-// // <source src="./382582_medium.mp4 "></source>
-// // `
+// v.innerHTML=
+// `
+// <source src="./382582_medium.mp4 "></source>
+// `
 
 
 // v.setAttribute('controls','')
@@ -119,15 +120,36 @@
 // document.body.append(v)
 
 
-//! multiple sources 
+//! TASK - include video tag and multiple video sources 
 
-let v=document.createElement('video')
+//long method
+// let velem = document.createElement('video')
+// document.body.append(velem)
+
+// let s1 = document.createElement('source')
+// velem.append(s1)
+// let s2 = document.createElement('source')
+// velem.append(s2)
+
+// let slist=velem.getElementsByTagName('source')[0]
+// console.log(slist) 
+
+// slist.setAttribute('src','./382582_medium.mp4')
+// slist.setAttribute('controls','')
+// slist.setAttribute('width','100')
+// slist.setAttribute("width=100px,height=300px")
+
+//! shorter way-
+let v = document.createElement('video')
+v.setAttribute('controls','')
+v.setAttribute('height','100')
+v.setAttribute('width','300')
+
+v.innerHTML=
+`
+<source src='https://cdn.pixabay.com/video/2026/11/17/389807_large.mp4'>
+<source src='./382582_medium.mp4'>
+`
+
 document.body.append(v)
-let video=document.getElementsByTagName('video')[0]
-console.log(video)
-let s=document.video
-console.log(s)
-// let s=document.video.createElement('source')
-console.log(s)
-video.append(createElement('source'))
 
