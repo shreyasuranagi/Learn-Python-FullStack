@@ -3,7 +3,7 @@
 // console.log(document)
 
 
-//! DOM Mnaipulation
+//! DOM Selecting HTML elements
 
 //~ 1. getElementById('idname')
 
