@@ -1,5 +1,5 @@
 //! acess global object - window in Browser environment
-// console.log(window)
+console.log(window)
 
 // console.log(this) // {} 
 /*
@@ -69,7 +69,7 @@ CacheStorage
 // console.log(globalThis.screen.availHeight) //ypeError: Cannot read properties of undefined (reading 'availHeight')
 
 
-// console.log(window.innerHeight); //768
+// console.log(window.innerHeight); //768 
 // console.log(window.innerWidth); //1366
 
 console.log(window.location)

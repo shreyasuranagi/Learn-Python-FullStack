@@ -18,6 +18,9 @@ let max = Math.max(...students.map(student => student.marks))
 console.log('Student with highest marks:', students.filter(student => student.marks == max))
 console.log('Student with highest marks:', students.filter(student => student.marks == max).map(student => student.name))
 
+//better 
+// console.log('Student with highest marks:',students.reduce((acc,curr)=> curr.marks>acc.marks?curr:acc)) // fgives only one tho 
+
 //! 3. Calculate the average marks 
 console.log('Average marks:', students.map(student => student.marks).reduce((acc, curr) => acc + curr) / students.length)
 
@@ -70,7 +73,8 @@ console.log('Products greater than 1000:\n', cart.filter(item=>item.price>1000))
 console.log('Array of product name:',cart.map(item=>item.name))
 
 //! 4. Find the product with id 2
-console.log('Product with id 2: ',cart.filter(item=>item.id==2))
+// console.log('Product with id 2: ',cart.filter(item=>item.id==2))
+// console.log('Product with id 2:',car.find(item=>item.id===2)
 
 //! 5. Increase the quantity of product ID 1 without directly modifying the original array
 // let copy=[...cart]
@@ -91,7 +95,7 @@ console.log('Product with id 2: ',cart.filter(item=>item.id==2))
 
 
 console.log('Increased quantity:',cart.map( (item)=>{
-    return {...item, quantity: item.quantity+1} //needs return otherwise , {...item} throws error
+    return item.id==1?{...item, quantity: item.quantity+1}:item //needs return otherwise , {...item} throws error
 }))
 console.log('Original cart:',cart)
 

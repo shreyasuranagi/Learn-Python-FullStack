@@ -55,9 +55,9 @@ HTMLCollection
 
 //~ getElementsByTagName() 
 
-// let headings = document.getElementsByTagName('h1')
-// console.log(headings)
-// console.log(headings[0].accesskey)
+let headings = document.getElementsByTagName('h1')
+console.log(headings)
+console.log(headings[0].accesskey)
 //*output-
 
 // HTMLCollection(5) [h1, h1, h1, h1, h1]
@@ -95,7 +95,7 @@ HTMLCollection
 
 //~ querySelect()
 
-// let head = document.querySelectorAll('h1.abc')
+// let head = document.querySelectorAll('.abc')
 // console.log(head)
 //*output-
 
