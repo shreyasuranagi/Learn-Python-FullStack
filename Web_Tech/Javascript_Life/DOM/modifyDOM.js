@@ -122,7 +122,7 @@
 
 //! TASK - include video tag and multiple video sources 
 
-//long method
+//! long method
 // let velem = document.createElement('video')
 // document.body.append(velem)
 
@@ -131,15 +131,20 @@
 // let s2 = document.createElement('source')
 // velem.append(s2)
 
-// let slist=velem.getElementsByTagName('source')[0]
+// console.log(velem.getElementsByTagName('source'))
+// let slist1=velem.getElementsByTagName('source')[0]
 // console.log(slist) 
 
-// slist.setAttribute('src','./382582_medium.mp4')
-// slist.setAttribute('controls','')
-// slist.setAttribute('width','100')
-// slist.setAttribute("width=100px,height=300px")
+// slist1.setAttribute('src','./382582_medium.mp4')
+// slist1.setAttribute('controls','')
+// slist1.setAttribute('width','100')
+// slist1.setAttribute('height','300')
+// //slist1.setAttribute("width=100px,height=300px") // doesnt work
 
-//! shorter way-
+
+
+
+//! shorter way-TASK
 let v = document.createElement('video')
 v.setAttribute('controls','')
 v.setAttribute('height','100')
@@ -149,7 +154,7 @@ v.innerHTML=
 `
 <source src='https://cdn.pixabay.com/video/2026/11/17/389807_large.mp4'>
 <source src='./382582_medium.mp4'>
+<source src='https://cdn.pixabay.com/video/2026/11/17/389807_large.mp4'>
 `
-
 document.body.append(v)
 
