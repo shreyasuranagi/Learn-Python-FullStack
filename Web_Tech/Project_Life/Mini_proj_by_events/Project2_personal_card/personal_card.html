@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body,
+        html {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .lefthalf {
+            width: 50%;
+            background-color: rgb(164, 154, 192);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 3px;
+            margin-top: 20px;
+        }
+
+        .righthalf {
+            width: 50%;
+            /* background-color: rgb(132, 122, 197); */
+            background-color: rgba(129, 156, 215, 0.322);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        label {
+            font-family: monospace;
+        }
+
+        h1,
+        h5 {
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        h3 {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        form button {
+            padding: 10px;
+            border: none;
+            border: 1px solid rgb(236, 224, 224);
+            border-radius: 10px;
+        }
+
+        input {
+            border-radius: 10px;
+            padding: 5px;
+            border:none;
+        }
+
+        .righthalf a {
+            text-decoration: none;
+            color: brown;
+            cursor: pointer;
+        }
+
+        .righthalf p {
+            padding: 5px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="lefthalf">
+
+        <h1>CARD MAKER</h1>
+        <h3>Create your own Personal Card</h3>
+        <br>
+        <h5>Enter your details</h5>
+
+        <form>
+
+            <label for="fullname">Enter Full Name:</label>
+            <input type='text' id="fullname" size='30' required>
+
+            <label for="role">Enter Role:</label>
+            <input type='text' id="role" required>
+
+            <label for="descr">Enter Description:</label>
+            <textarea id="descr" rows=7 cols='50' placeholder="Write your professional summary here."
+                required></textarea>
+
+            <!-- <label>Enter links:</label> -->
+            <label for="phone">Enter Phone:</label>
+            <input type='tel' id="phone" required>
+
+            <label for="lin">LinkedIn:</label>
+            <input type="url" id="lin" size='50' required>
+
+            <label for="github">GitHub:</label>
+            <input type="url" id="github" size='50' required>
+
+            <label for="pic">Upload your picture:</label>
+            <input type="url" id="pic" size="50">
+
+            <button>Create Card</button>
+
+        </form>
+
+    </div>
+
+    <div class="righthalf">
+        <p>Your Card will appear here...</p>
+    </div>
+
+    <script src="./personal_card.js"></script>
+</body>
+
+</html>
