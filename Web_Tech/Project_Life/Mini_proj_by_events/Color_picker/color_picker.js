@@ -3,6 +3,10 @@
 let inp = document.getElementsByTagName('input')[0]
 console.log(inp)
 
+inp.addEventListener('change',(e)=>{
+    e.preventDefault()
+})
+
 let btn2 = document.getElementsByClassName('btn2')[0]
 console.log(btn2)
 
@@ -40,12 +44,15 @@ function handleApply(e){
     if (beforeColor===afterColor){
         console.log('colors are same')
         
-        p.innerText='Enter a valid color'
+        let timerid = setTimeout(()=>{
+            p.innerText='enter a valid color'
+        })
 
-    }
-    
+        setTimeout(()=>{
+            p.innerText=''
+        },2000)    
+    }   
     inp.value=''
-
 }
 
 
