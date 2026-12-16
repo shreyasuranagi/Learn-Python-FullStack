@@ -1,4 +1,3 @@
-function handle(){
+function handleforward(){
     window.history.forward()
-    history.go(0)
 }
