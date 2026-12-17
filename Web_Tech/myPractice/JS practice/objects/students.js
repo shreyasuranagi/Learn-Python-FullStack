@@ -14,7 +14,7 @@ console.log('Passed students:', students.filter(student => student.marks >= 35))
 console.log('Passed students:', students.filter(student => student.marks >= 35).map(student => student.name))
 
 //! 2. find the student who scored the highest marks
-let max = Math.max(...students.map(student => student.marks))
+let max = Math.max(...(students.map(student => student.marks)))
 console.log('Student with highest marks:', students.filter(student => student.marks == max))
 console.log('Student with highest marks:', students.filter(student => student.marks == max).map(student => student.name))
 
