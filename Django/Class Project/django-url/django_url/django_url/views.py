@@ -11,7 +11,10 @@ def response(req, num):
         return render(req,'response1.html')
     elif num==2:
         return render(req,'response2.html')
+    else:
+        return render(req,'response3.html')
 
     
 def any(req,value):
+    print('Value:',value)
     return render(req,'response1.html')
