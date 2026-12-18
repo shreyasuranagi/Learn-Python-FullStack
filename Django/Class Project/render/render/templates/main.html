@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel='stylesheet' href="../static/css/main.css"> <!--wont work as it is relative to the 8000/static/..path and that route name doesnt hav e apth!-->
+    <!--solution: go for DTL tags!-->
+</head>
+<body>
+    <h1>Main page</h1>
+    <p>These are the products on the main page</p>
+    <ol>
+        <li>apple</li>
+        <li>mangoes</li>
+        <li>bananas</li>
+        <li>oranges</li>
+    </ol>
+    <a href="../">Go back to home page</a> <!--static but relative references to the CURRENT url!!-->
+
+    <!-- we cannot give here ./home/ becuase it searches for /main/home/ page-->
+</body>
+</html>

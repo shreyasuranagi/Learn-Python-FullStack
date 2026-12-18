@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel='stylesheet' href="../static/css/home.css"> <!--will not work as it checks relative to thr url path and not the browser path-->
+    <!--solution : go for dtl tags-->
+</head>
+<body>
+    <h1>HOme</h1>
+    <p>Welcome to home page. Navigate to links here</p>
+    <ul>
+        <li><a href='./main/'>Main</a></li> <!--static url but relative references to the url-->
+        <li><a href='http://127.0.0.1:8000/about/'>About</a></li> <!--static url fixed references-->
+        
+    </ul>
+</body>
+</html>
