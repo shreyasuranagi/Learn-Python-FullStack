@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        }
+        h1{
+            background-color: #1F06AC;
+            color: #E3EF4F;
+        }
+        body{
+            background-color:beige;
+        }
+        a{
+            text-decoration:none;
+            margin-right:20px;
+            cursor:pointer;
+            margin-top:30px;
+            color: #5882E8;
+            padding:5px;
+            
+        }
+        a:hover{
+            text-decoration: underline;
+            background-color: #5882E8;
+            color:#E3EF4F;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+    <h1>ECOM task - Categories</h1>
+    <a href="{% url 'fashion' 'None' %}">Fashion</a>
+    <a href="{% url 'healthcare' 'None' %}">Healthcare</a>
+    <a href="{% url 'accessories' 'None' %}">Accessories</a>
+    <a href="{% url 'footwear' 'None' %}">Footwear</a>
+    <a href="{% url 'electronics' 'None' %}">Electronics</a>
+    </center>
+</body>
+</html>

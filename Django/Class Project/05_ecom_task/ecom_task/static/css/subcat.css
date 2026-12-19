@@ -1,0 +1,50 @@
+/*sub cateogry main page*/
+
+* {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* categroy name-h1, subcategory name-h2*/
+
+h1 {
+    background-color: #1F06AC;
+    color: #E3EF4F;
+}
+
+body {
+    background-color: beige;
+}
+
+h2 {
+
+    background-color: #5882E8;
+    color: #b1c4d9;
+}
+
+
+/* sub category product links*/
+
+a {
+    margin-right: 20px;
+    cursor: pointer;
+    margin-top: 30px;
+    color: #5882E8;
+    padding: 5px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* home page link*/
+.gohome {
+    text-decoration: underline;
+    /* background-color: #5882E8; */
+    color: #5882E8;
+    font-size: 12px;
+    font-weight: 100;
+
+}

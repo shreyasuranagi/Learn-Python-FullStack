@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/subcat.css' %}">
+</head>
+<body>
+    <center>
+        <h1>Accessories</h1>
+        <a class="gohome" href="{% url 'home' %}">Go back to Home page</a>
+        <h2>Accessories subcategories</h2>
+        <a href="{% url 'accessories' 'keychains' %}">Keychains</a>
+        <a href="{% url 'accessories' 'hand_bags' %}">Hand bags</a>
+        <a href="{% url 'accessories' 'watches' %}">Watches</a>
+    </center>
+</body>
+</html>
