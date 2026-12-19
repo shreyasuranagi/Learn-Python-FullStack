@@ -98,7 +98,8 @@ Configure the static folder inside of setting.py at the end of the file:-
     ]
 ```
 
+# dynamic URL and DTL Tags
 
 
-
+# Django Applications 
 
