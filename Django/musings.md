@@ -70,3 +70,21 @@ If you later apply custom middleware, rate limits, caching, or permissions based
 
 If you put /mobiles/ at the top level, you are claiming a single root word for the entire site. What happens when you also have a used-mobiles/ section, a mobile-accessories/ section, or a mobiles/ blog tag? Grouping under /electronics/ gives each domain its own namespace in the URL itself.
 
+**Knowing where a URL comes from**
+The URL prefix in your main urls.py and the app_name in links like blog:detail show which app owns the route. As apps grow, short comments and jumping to the view in your editor keep things easy to trace.
+
+**URL migration**
+URL migration means moving a page or section to a new URL address without breaking old links or bookmarks. You often keep the old path or redirect it for a while so visitors do not see a "page not found" error.
+
+
+**why we need trailing forward slash /**
+
+Trailing slashes & APPEND_SLASH: Django usually expects a trailing slash (about/) and redirects about to about/ unless configured otherwise—handy to know when debugging redirects or forms.
+
+
+**Duplicate names and app_name**
+Django stores route names in a lookup list, so a later route with the same name can quietly overwrite an earlier one. app_name is not forced by Django, but using it is strongly recommended in multi-app projects so names stay separate like blog:detail and shop:detail
+
+
+
+

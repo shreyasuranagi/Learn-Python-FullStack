@@ -24,3 +24,8 @@ urlpatterns = [
     path('app1/',include('app1.urls')),
     
 ]
+
+# here we created can call base app / acess base app urls through 2 rotues - base/ as well as /
+# it is used to show we can call view function through multiple routes
+# but it is not the practice
+
