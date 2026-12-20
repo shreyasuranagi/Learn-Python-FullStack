@@ -1,12 +1,55 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
 </head>
+
 <body>
     <h1>Watches</h1>
     <a href="{% url 'accessories' 'none' %}">Go back to Accessories Page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/accessories/digital-watch.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Ironman</div>
+                <div class="product_name">Digital watch</div>
+                <div class="price">540</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/accessories/pocket-watch.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Timekeep</div>
+                <div class="product_name">Pocketwatch</div>
+                <div class="price">800</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/accessories/smartwatch.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Firebollt</div>
+                <div class="product_name">Smartwatch</div>
+                <div class="price">1200</div>
+            </div>
+        </div>
+
+    </div>
+
 </body>
+
 </html>

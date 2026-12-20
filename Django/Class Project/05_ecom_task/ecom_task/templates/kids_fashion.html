@@ -1,13 +1,54 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
 </head>
+
 <body>
     <h1>Kid's fashion - Products</h1>
     <a href="{% url 'fashion' 'None' %}">Back to Fashion Page</a>
-    
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/two_kids.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Lillies</div>
+                <div class="product_name">Kid shirts</div>
+                <div class="price">300</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/kid_tshirt.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">claywork</div>
+                <div class="product_name">Red tshirt kids</div>
+                <div class="price">900</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/frock.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">liliputs</div>
+                <div class="product_name">girls frock</div>
+                <div class="price">200</div>
+            </div>
+        </div>
+
+
+    </div>
 </body>
+
 </html>

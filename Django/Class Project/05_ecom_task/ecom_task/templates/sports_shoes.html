@@ -1,12 +1,52 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">   
 </head>
 <body>
     <h1>Sports shoes</h1>
     <a href="{% url 'footwear' 'None' %}">Go back to Footwear Page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/footwear/sports-shoes1.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Belenciaga</div>
+                <div class="product_name">Running shoes</div>
+                <div class="price">940</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/footwear/sports-shoes2.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Nike</div>
+                <div class="product_name">Athletic shoes</div>
+                <div class="price">2500</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/footwear/sports-shoes3.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Adidas</div>
+                <div class="product_name">Jogging shoes</div>
+                <div class="price">1990</div>
+            </div>
+        </div>
+
+    </div>
+     
 </body>
 </html>

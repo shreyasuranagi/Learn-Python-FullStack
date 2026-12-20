@@ -1,12 +1,55 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
 </head>
+
 <body>
     <h1>Laptop Products</h1>
     <a href="{% url 'electronics' 'None' %}">Go back to Electronics Page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/electronics/black_laptop.png' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Lenovo</div>
+                <div class="product_name">Lenovo A20</div>
+                <div class="price">40000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/electronics/silver_laptop.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Asus</div>
+                <div class="product_name">Asus X7500</div>
+                <div class="price">50000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/electronics/mac.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Apple</div>
+                <div class="product_name">Mac 380</div>
+                <div class="price">100000</div>
+            </div>
+        </div>
+
+    </div>
+
 </body>
+
 </html>

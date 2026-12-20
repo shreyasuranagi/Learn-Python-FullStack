@@ -1,12 +1,63 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}" >
 </head>
 <body>
     <h1>Tablets</h1>
     <a href="{% url 'healthcare' 'None' %}">Back to Healthcare page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/healthcare/many_tablets.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Misc.</div>
+                <div class="product_name">Vitamins</div>
+                <div class="price">470</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/healthcare/round_tablets.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Crocin inc.</div>
+                <div class="product_name">Crocin</div>
+                <div class="price">60</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/healthcare/white_tablet.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Darwin</div>
+                <div class="product_name">Calpol</div>
+                <div class="price">80</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/healthcare/capsules.avif' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Dolo</div>
+                <div class="product_name">Painkiller</div>
+                <div class="price">100</div>
+            </div>
+        </div>
+
+    </div>
+
 </body>
 </html>

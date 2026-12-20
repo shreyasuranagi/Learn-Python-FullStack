@@ -1,12 +1,53 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
 </head>
 <body>
     <h1>Handbags</h1>
     <a href="{% url 'accessories' 'none' %}">Go back to Accessories Page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/accessories/blackbag.png' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">lara vel</div>
+                <div class="product_name">Black hand bag</div>
+                <div class="price">540</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/accessories/makeupbag.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Jimmy choo</div>
+                <div class="product_name">Make up bag</div>
+                <div class="price">800</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/accessories/leatherbag.png' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Louis vuitton</div>
+                <div class="product_name">Leather Bag</div>
+                <div class="price">1100</div>
+            </div>
+        </div>
+
+    </div>
+
+
 </body>
 </html>

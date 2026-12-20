@@ -1,12 +1,55 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
 </head>
+
 <body>
     <h1>Mobiles - Products</h1>
     <a href="{% url 'electronics' 'None' %}">Go back to Electronics Page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/electronics/samsung.png' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Samsung</div>
+                <div class="product_name">A20</div>
+                <div class="price">16000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/electronics/iphone.png' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Apple</div>
+                <div class="product_name">iphone 17</div>
+                <div class="price">99999</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/electronics/gold_phone.png' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Coolpad</div>
+                <div class="product_name">Coolpad s21 ec</div>
+                <div class="price">10000</div>
+            </div>
+        </div>
+
+    </div>
+
 </body>
+
 </html>

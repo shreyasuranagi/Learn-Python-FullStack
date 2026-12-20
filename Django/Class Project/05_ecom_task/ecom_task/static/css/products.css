@@ -1,0 +1,95 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body{
+    background-color: rgb(207, 207, 197);
+}
+
+body>a {
+    margin-left: 10px;
+}
+
+h1 {
+    background-color: #5882E8;
+    color: #b1c4d9;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+
+/* grid */
+.product_grid {
+    margin: 20px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 300px;
+    gap: 15px;
+}
+
+/* product card*/
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgba(246, 246, 241, 0.579);
+    border-radius: 30px;
+    box-shadow: 2px 2px 2px 2px grey;
+    padding: 5px 5px;
+    overflow: hidden;
+}
+
+
+.image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    height:200px;
+    /* width:100%; */
+}
+
+.image img{
+    height: 100%;
+    width:auto;
+}
+
+/* product details */
+.details {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    width: 100%;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    margin-top:10px;
+
+}
+
+.brand{
+    color:#b1c4d9;
+    letter-spacing: 3px;
+    font-weight: 100;
+}
+
+.product_name{
+    letter-spacing: 2px;
+}
+
+.price{
+    color:#5882E8;
+    align-self: flex-end;
+    margin-right:10px;
+}
+
+.price::before{
+    content:'Rs. '
+}

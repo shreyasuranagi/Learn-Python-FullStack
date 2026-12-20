@@ -1,13 +1,67 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
+
 </head>
+
 <body>
     <h1>Women's Fashion - products</h1>
     <a href="{% url 'fashion' 'None' %}">Back to Fashion Page</a>
 
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/women_formal.jpeg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Skyside</div>
+                <div class="product_name">Women Formal shirt</div>
+                <div class="price">600</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/women_jeans.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">West Ward</div>
+                <div class="product_name">Women Jeans</div>
+                <div class="price">900</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/women_tshirt.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Lark</div>
+                <div class="product_name">White Tshirt</div>
+                <div class="price">200</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image" id="image2">
+                <img src="{% static 'images/fashion/formal_pant.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Larklore</div>
+                <div class="product_name">Formal pant</div>
+                <div class="price">600</div>
+            </div>
+        </div>
+
+
+    </div>
 </body>
+
 </html>

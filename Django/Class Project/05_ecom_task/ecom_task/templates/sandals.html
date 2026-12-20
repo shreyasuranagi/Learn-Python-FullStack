@@ -1,12 +1,53 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/products.css' %}">
 </head>
 <body>
     <h1>Sandals</h1>
     <a href="{% url 'footwear' 'None' %}">Go back to Footwear Page</a>
+
+    <div class="product_grid">
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/footwear/ballet-shoes.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Cara</div>
+                <div class="product_name">Bellet pointe shoes</div>
+                <div class="price">940</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/footwear/flip-flops.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Flippi</div>
+                <div class="product_name">Flip flops</div>
+                <div class="price">250</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="image">
+                <img src="{% static 'images/footwear/brown-sandals.jpg' %}" alt="product image here">
+            </div>
+            <div class="details">
+                <div class="brand">Birkenstock.</div>
+                <div class="product_name">Brown sandals</div>
+                <div class="price">1990</div>
+            </div>
+        </div>
+
+    </div>
+
+
 </body>
 </html>
