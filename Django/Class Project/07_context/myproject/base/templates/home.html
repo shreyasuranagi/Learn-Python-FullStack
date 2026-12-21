@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>Home page of base app</h1>
+    <p>{{data}}</p>
+    <h2>{{data2}}</h2>
+    <p>the list is:{{data3}}</p>
+    <h3>The elements of the list are(for loop):</h3>
+    {% for i in data3 %}
+    <h5>{{i}}</h5>
+    {% endfor %}
+
+    <hr>
+
+    <h3>The elements of the list are(if block):</h3>
+    {% for i in data3 %}
+
+    {% if i >= 30 %}
+
+    <h5>{{ i }}</h5>
+
+    {% else %}
+
+    <h5>this is else block</h5>
+
+    {% endif %}
+
+    {% endfor %}
+
+    <hr>
+
+    <h2>looping through multiple dictionaries</h2>
+
+    <h3>{{d1.k1}}</h3>
+
+    <h2>{% for i in dict %}</h2>
+    <h3>{{i.k1}}</h3>
+    <h3>{{i.k2}}</h3>
+    <h3>{{i.k3}}</h3>
+    {% endfor %}
+    </center>
+</body>
+</html>
