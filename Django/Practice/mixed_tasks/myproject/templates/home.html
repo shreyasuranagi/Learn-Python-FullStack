@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Home Page</h1>
+    <a href="{% url 'v1' %}">v1</a>
+    <a href="{% url 'v2' %}">v2</a>
+    <a href="{% url 'profile' %}">profile</a>
+    <hr>
+    <p>Method 1 if else in HTML</p>
+    <a href="{% url 'articles' 'tech' %}">Tech News</a>
+    <a href="{% url 'articles' 'sports' %}">Sports News</a>
+    <p>Method 2 if else in views</p>
+    <a href="{% url 'articles2' 'tech' %}">Tech News</a>
+    <a href="{% url 'articles2' 'sports' %}">Sports News</a>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <img src="" alt="profile pic">
+        <h1>Name:{{name}}</h1>
+        <h3>Role:{{role}}</h3>
+        <hr>
+        <h4>Skills:(without for, using skills.tech.0..)</h4>
+        <h5>Technical Skills: {{skills.tech}}</h5>
+        <ul style="list-style-position:inside">
+            <li>{{skills.tech.0}}</li>
+            <li>{{skills.tech.1}}</li>
+            <li>{{skills.tech.2}}</li>
+        </ul>
+
+        <hr>
+        <h4>Skills:(using for and forloop.counter0 and forloop.counter>=1)</h4>
+        <h5>Technical Skills: {{skills.tech}}</h5>
+        <ul style="list-style-position:inside">
+            {% for i in skills.tech %}
+            {% if forloop.counter0 >= 1 %}
+            <p>{{i}}</p>
+            {% endif %}
+            {% endfor %}
+        </ul>
+
+        <hr>
+        <h4>Skills:(using enumerate)</h4>
+        <h5>Technical Skills: {{skills.tech}}</h5>
+        <ul style="list-style-position:inside">
+            {% for i in skills.tech %}
+            {% if forloop.counter0 >= 1 %}
+            <p>{{i}}</p>
+            {% endif %}
+            {% endfor %}
+        </ul>
+
+        <hr>
+        <h5>Soft Skills:</h5>
+        <ul>
+            {% for soft in skills.Soft_Skills %} <!--spaces not alloed in keys as it cannot be parsed by DTL-->
+            <li>{{soft}}</li>
+            {% endfor %}
+        </ul>
+
+
+    </center>
+</body>
+
+</html>

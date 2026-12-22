@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Articles</h1>
+    <h2>Tech articles</h2>
+    {% if data.input == 'tech' %}
+
+    <hr>
+    <h3>data</h3>
+    <p>{{data}}</p>
+
+    <hr>
+    <h3>input</h3>
+    <p>{{data.input}}</p>
+
+    <hr>
+    <h3>topic</h3>
+    <p>{{topic}}</p>
+
+
+    <hr>
+    <h3>topic.tech</h3>
+    <p>{{topic.tech}}</p>
+
+    <hr>
+    <h3>topic.tech</h3>
+    {% for news in topic.tech %}
+    <p>{{news}}</p>
+    {% endfor %}
+
+    <hr>
+     <h3>topic.keys</h3>
+    {% for news in topic.tech.keys %}
+    <p>{{news}}</p>
+    {% endfor %}
+
+    <hr>
+     <h3>topic.values</h3>
+    {% for news in topic.tech.values %}
+    <p>{{news}}</p>
+    {% endfor %}
+
+   
+
+    <h1> FINAL TECH ARTICLES </h1>
+
+    {% for ts in topic.tech.values %}
+    <h3>Title:{{ts.title}}</h3>
+    <p>Summary:{{ts.summary}}</p>
+    {% endfor %}
+
+
+    {% endif %}
+
+
+    <!--article for sports-->
+
+    <h2>Sports articles</h2>
+    {% if data.input == 'sports' %}
+
+    
+
+    <h1> FINAL TECH ARTICLES </h1>
+
+    {% for ts in topic.tech.values %}
+    <h3>Title:{{ts.title}}</h3>
+    <p>Summary:{{ts.summary}}</p>
+    {% endfor %}
+
+
+    {% endif %}
+</body>
+</html>
