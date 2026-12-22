@@ -1,0 +1,14 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+<h2>home page</h2>
+<a href="{% url 't1' %}">Go to t1</a>
+<a href="{% url 't2' %}">Go to t2</a>
+<a href="{% url 'a1' %}">Go to a1</a>
+<a href="{% url 'a2' %}">Go to a2</a>
+{% endblock %}
+
+{% block b2 %}
+<h3>This is block b2</h3>
+{% endblock %}
+
