@@ -44,7 +44,7 @@ def r1(request):
     return render(request,'r1.html')
 ```
 
-why we use path function?
+**why we use path function?**
 
 path() function is used to call the view function.
 
@@ -56,7 +56,7 @@ it takes 3 arguments: path(route_name, view_function_name, kwargs(optional dicti
 it receives the request if the route name of the request URL matched the route name of the path()(1st argument) and then view function(2nd argument is called) along with kwargs(3rd argument) and stores the relative path of the route_name inside an identifier(4th argument)
 
 
-what are the 3 arguments of path() function?
+**what are the 3 arguments of path() function?**
 
 1. route_name 
 
@@ -221,6 +221,8 @@ link DTL - to link the CSS file with the HTML file -  ```<link rel="stylesheet" 
 
 image DTL - to get the image in the HTML file - ```<img src="{% static 'images/img.jpeg' %}" alt='title'>```
 
+
+
 **when is route name used?(2 scenarios)**
 
 a. route name is used inside URL when request is sent inside URL
@@ -236,3 +238,89 @@ python manage.py runserver
 **how to kill server?**
 
 Ctrl+C (once or twice)
+
+# TEMPLATE INHERITANCe
+
+**What is template inheritance?**
+
+Template inheritance is the process of inheriting(deriving/copying) 1 template file to another template file.
+the template file contains some boilerplate code - basic code to be repeated everywhere.
+
+**What is boilerplate code?**
+
+boilerplate code - resuable code that is repeated 
+
+**Why we use template inheritance?**
+
+- to avoid code repition
+- to easily apply the same CSS styles for multiple pages
+
+**How to implement template inheritance?**
+
+using the extends DTL tag inside the child template. 
+
+It contains extends along with parent template file name
+
+```
+{% extends 'main.html' %}
+```
+
+The html content of Parent Template is inherited to Child template using extends DTL tag.
+
+**What is parent and child template?**
+
+Parent template is the html file present in the template folder of the base directory(outer directory). 
+
+Child template is the html file present in the template folder of the application directory. 
+
+**How do you inherit HTML content?**
+
+using *extends* dtl tag and *block* dtl tag.
+
+**What is block dtl tag?**
+
+Block DTL tag is used to *write* the child page content.
+before we use blocks, in child template, 
+Blocks are defined in the Parent template. 
+and Blocks are used in the child template.
+
+Syntax-to define a block-in Parent template
+```
+{% block b1 %}
+{% endblock %}
+```
+
+Syntax-to use a block-in Child Template
+```
+{% block b1 %}
+//HTML content goes here
+{% endblock %}
+
+```
+
+**how does block DTL tag work?**
+1. first define the block(with block name) in Parent template using block DTL tag
+2. then inherit the template to the Child template using the extends DTL tag 
+3. then use the block(with block name) in Child template using extends DTL tag
+
+the html content of Parent template is copied inside the Child template,
+then,
+HTML content inside of the the block in the Child template is inserted into the block having same name in the Parent template.
+
+
+**SOME NOTES ON Template INheritance**
+
+- In Child template/page , anything written without block will not be displayed
+- We should not write comments in HTML Page.
+- We usually create only templates in base directory and inherit it to appliction directories templates using extends
+- Blocks are only defined once, otherwise error
+- EVERYTHING written in Child template must be written using Block tag
+- Always follow the order of the parent template file.
+- We cannot write duplicate blocks in same page
+- A Parent template can have multiple child templates. eg - product card template can be repeated in multiple child templates
+- A Child template cannot have multiple parent templates/ i.e., it cannot have multiple extends. 
+
+
+
+
+
