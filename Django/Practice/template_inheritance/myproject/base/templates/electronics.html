@@ -1,0 +1,11 @@
+{% extends 'category_home.html' %}
+
+{% for i in 3 %}
+
+{% block category %}
+<h1>elec</h1>
+<a href="{% url 'subcat' 'laptops' %}">laptop</a>
+<a href="{% url 'subcat' 'homeapps' %}">homeapps</a>
+{% endblock %}
+
+{% endfor %}
