@@ -1,0 +1,8 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+<h1>this is app1 page 1</h1>
+<a href="{% url 'app1p' 'page2' %}">go to app1 page2</a>
+<a href="{% url 'app2' 'page1' %}">go to app2 page1</a>
+<a href="{% url 'app2' 'page2' %}">go to app2 page2</a>
+{% endblock %}

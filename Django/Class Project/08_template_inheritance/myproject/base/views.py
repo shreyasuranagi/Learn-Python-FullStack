@@ -9,3 +9,6 @@ def t1(req):
 
 def t2(req):
     return render(req,'t2.html')
+
+def copy(req):
+    return render(req,'copy.html')

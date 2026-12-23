@@ -1,6 +1,11 @@
 {% extends 'main.html' %}
 
 {% block b1 %}
+{% include 'nav1.html' %}
 <h2>t1 page</h2>
 <a href="{% url 'home' %}">go to home</a>
+{% include 'nav.html' %}
+{% include 'nav.html' %}
 {% endblock %}
+
+<h1>hello</h1>
