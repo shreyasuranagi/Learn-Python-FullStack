@@ -63,38 +63,54 @@ def articles(req,topic):
 
 def articles2(req,topic2):
 
+    # d={
+    #     "sports":[
+    #         {
+    #             'title':'Gold for India',
+    #             'summary':'21 Gold medals'
+    #         },
+    #         {
+    #             'title':'Cricket champions',
+    #             'summary':'RCB wins again'
+    #         }
+    #     ],
+    # }
 
-    {  "data": {
-                      
-                "sports": [
+    
+    d= {      
+            "sports": 
+            [
+                {
+                    "title": "Gold for India in Olympics",
+                    "summary": "21 Gold medals this year",
+                },
                     {
-                        "title": "Gold for India in Olympics",
-                        "summary": "21 Gold medals this year",
-                    },
-                     {
-                        "title": "Cricket Champions",
-                        "summary": "RCB wins 2nd time",
-                    },
-                ],
-                "tech": [
+                    "title": "Cricket Champions",
+                    "summary": "RCB wins 2nd time",
+                },
+            ],
+            "tech": 
+            [
+                {
+                    "title": "ai boom",
+                    "summary": "ai increasing companies",
+                },
                     {
-                        "title": "ai boom",
-                        "summary": "ai increasing companies",
-                    },
-                     {
-                        "title": "new iphone released",
-                        "summary": "here are the features",
-                    },
-                ]
-
-                
-            }
+                    "title": "new iphone released",
+                    "summary": "here are the features",
+                },
+            ] 
         }
+        
 
 
     if topic2.lower()=='tech':
-        render(req,'tech.html',)
+        return render(req,'articles2.html',{'news':d['tech']})
     elif topic2.lower()=='sports':
-        render(req,'sports.html')
+        return render(req,'articles2.html',{'news':d['sports']})
     else:
-        render(req,'home.html')
+        return render(req,'home.html')
+
+
+def banner(req):
+    return render(req,'banner.html',{'status':'None','announcement':"Today's offers are out"})

@@ -6,6 +6,16 @@
     <title>Document</title>
 </head>
 <body>
+    <h1>Articles 2</h1>
+    <a href="{% url 'home' %}">GO back to home</a>
+
     
+    <p>Data:{{news}}</p>
+
+    <hr>
+    {% for n in news %}
+    <h2>Title:{{n.title}}</h2>
+    <p>Summary:{{n.summary}}</p>
+    {% endfor %}
 </body>
 </html>

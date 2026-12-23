@@ -6,6 +6,15 @@
     <title>Document</title>
 </head>
 <body>
-    
+    {% if status == 'open' %}
+    <h1>Status:{{status}}</h1>
+
+    {% elif status == 'None' %}
+    <p>Status: Closed</p>
+    <marquee>Accouncement:{{announcement}}</marquee>
+
+    {% endif %}
+
+
 </body>
 </html>

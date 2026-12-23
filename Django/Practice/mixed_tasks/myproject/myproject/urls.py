@@ -27,4 +27,5 @@ urlpatterns = [
     path('profile/',profile,name='profile'),
     path('articles/<str:topic>',articles,name='articles'),
     path('articles2/<str:topic2>',articles2,name='articles2'),
+    path('banner',banner,name='banner')
 ]
