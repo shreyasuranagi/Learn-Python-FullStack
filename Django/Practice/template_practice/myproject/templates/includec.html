@@ -1,0 +1,10 @@
+{% extends 'includep.html' %}
+{% include 'includep.html' %}
+
+<p>hello - child </p>
+
+{% block b %}
+<p>this is child block content</p>
+{% endblock %}
+
+{% include 'includep.html' %}
