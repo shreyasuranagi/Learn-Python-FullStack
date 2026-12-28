@@ -1,0 +1,16 @@
+{% extends 'main.html' %}
+{% include 'nav.html' %}
+{% load static %}
+
+{% block b1 %}
+
+    <h1>View details</h1>
+    <h2>Name:{{m.name}}</h2>
+    <img src = '{% static m.image %}' width="300">
+    <p>Genre:{{m.genre}}</p>
+    <p>Languages:{{m.language}}</p>
+    <p>Ratings:{{m.ratings}}</p>
+    <p>Release:{{m.release}}</p>
+    <p>Top:{{m.top}}</p>
+
+{% endblock %}

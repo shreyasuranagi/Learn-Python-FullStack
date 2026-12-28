@@ -1,0 +1,38 @@
+/* nav bar css */
+
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+nav{
+    height:10vh;
+    background-color: greenyellow;
+    color:rgb(4, 43, 111);
+    font-size:18px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight:600;
+    .logo{
+        width:30px;
+        color:rgb(11, 93, 116);
+        padding-left:10px;
+        font-size:24px;
+    }
+    .links{
+        display:flex;
+        justify-content: space-around;
+        padding-right:10px;
+        a{
+            color:rgb(42, 149, 45); 
+            text-decoration: none;
+            padding-left:20px;
+            
+        }
+        
+    }
+}
+
+
