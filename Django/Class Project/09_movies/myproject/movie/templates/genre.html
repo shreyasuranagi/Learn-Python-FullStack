@@ -5,18 +5,18 @@
 
 {% block b1 %}
 
-<h1>{{m.genre}} movies</h1>
-    
+<h1>{{genre}} movies</h1>
 
-    {% for m in movies %}
-        <img src = '{% static m.image %}' width="300">
-        <h2>Name:{{m.name}}</h2>
-        <p>Rating:{{m.rating}}</p>
-        <p>View details:<a href="{% url 'viewdetail' m.id %}">View Details</a></p>
-        
-    {% endfor %}
 
-    {% empty %}
-    <h2>No movies found</h2>
+{% for m in movies %}
+
+<img src='{% static m.image %}' width="300">
+<h2>Name:{{m.name}}</h2>
+<p>Rating:{{m.rating}}</p>
+<p>View details:<a href="{% url 'viewdetail' m.id %}">View Details</a></p>
+{% empty %}
+<h2>No movies found</h2>
+
+{% endfor %}
 
 {% endblock %}

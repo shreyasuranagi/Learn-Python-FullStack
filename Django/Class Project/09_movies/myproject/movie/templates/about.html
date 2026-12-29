@@ -1,0 +1,19 @@
+{% extends 'main.html' %}
+{% include 'nav.html' %}
+{% load static %}
+
+{% block b1 %}
+<h1>About page</h1>
+<p>This is a movie catalog web app.</p>
+<p>You can browse by:</p>
+<ol>
+    <li>Top Movies</li>
+    <li>All moviess</li>
+    <li>By genres</li>
+    <ul>
+        <li>Drama</li>
+        <li>Action</li>
+        <li>Sci=-fi</li>
+    </ul>
+</ol>
+{% endblock %}

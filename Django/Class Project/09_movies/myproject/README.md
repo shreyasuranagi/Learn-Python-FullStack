@@ -96,6 +96,9 @@ Avoids empty-layout quirks: If you loop over all movies in a template and hide i
 
 For in-memory Python lists, Approach 4 (finding the single matching dict in the view and passing it as movie) is the cleanest and safest because templates stay simple ({{ movie.language }}) and IDs don't have to match list positions. In a real Django app using a database (Model), you would replace that loop with get_object_or_404(Movie, id=id).
 
+**Why {{ genre }} in Context Is Better**
+Works when movies is empty: {{ movies.0.genre }} fails silently (renders nothing) when movies has no matches, leaving a broken heading like  movies. {{ genre }} still displays the requested genre alongside your No movies found message.
+
 
 ---
 

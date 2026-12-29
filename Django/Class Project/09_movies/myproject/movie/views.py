@@ -85,9 +85,21 @@ def allmovies(req):
 
 def genre(req,genre):
     m=[i for i in movie_data if i['genre'].lower()==genre.lower()]
-    return render(req,'allmovies.html',{'movies':m})
+    
+    return render(req,'genre.html',{'movies':movie_data,'genre':genre.capitalize()})
 
 def viewdetail(req,id):
-    return render(req,'viewdetail.html',{'m':movie_data[id-1]})
-    # OR - m = [ i for i in movie_data if i['id']==n] then pass : {'movie':m}
+    #return render(req,'viewdetail.html',{'m':movie_data[id-1]}) # wrong- what if that given id doesnt exist - suer sees error page
 
+
+    m = [ i for i in movie_data if i['id']==id]
+    return render(req,'viewdetail.html',{'movie':m})
+
+    # movie=None
+    # for m in movie_data:
+    #     if m['id']==id:
+              #m={'movie':i}
+    #return render(req,'viewdetail.html',m)
+
+def about(req):
+    return render(req,'about.html')

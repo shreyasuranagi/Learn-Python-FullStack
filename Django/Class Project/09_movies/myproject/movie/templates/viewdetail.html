@@ -4,6 +4,8 @@
 
 {% block b1 %}
 
+    {% for m in movie %}
+
     <h1>View details</h1>
     <h2>Name:{{m.name}}</h2>
     <img src = '{% static m.image %}' width="300">
@@ -12,5 +14,10 @@
     <p>Ratings:{{m.ratings}}</p>
     <p>Release:{{m.release}}</p>
     <p>Top:{{m.top}}</p>
+
+    {% empty %}
+    <h2>No movie found</h2>
+
+    {% endfor %}
 
 {% endblock %}
