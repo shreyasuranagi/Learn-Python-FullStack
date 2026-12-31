@@ -20,3 +20,17 @@ This is the main reason developers love using the Django ORM. You just write mod
 
 superuser - id, password, lastlogin, issuperuser, username, username , lastname, isstaff, is active date joined, first name
 
+The objective is to create models that you can refer to in future projects and understand:
+
+Common field attributes – applicable to almost every Django field.
+
+Data-type-specific attributes – such as max_length, max_digits, decimal_places, upload_to, etc.
+
+Validation attributes – validators, choices, blank, null, etc.
+
+Database-related attributes – db_index, db_column, db_comment, db_tablespace, etc.
+
+Python/Django behaviour attributes – default, editable, auto_created, serialize, etc.
+
+Model-level attributes – Meta, constraints, indexes, ordering, and mo
+
